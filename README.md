@@ -1,18 +1,18 @@
 # AI Infra / AI4AI 岗位招聘（北京 / 上海 / 深圳 / 杭州）
 
-> 🔥 **超进化智能、Naive AI 急招进行中** ｜ 墨紫方昇岗位已停止招聘 ｜ 最后更新：2026-12-21
+> 🔥 **多家 AI Infra / AI4AI 公司急招中** ｜ 原客户岗位已停止招聘 ｜ 最后更新：2026-12-21
 >
-> **投递方式**：简历发送至 **Sherry.sy1225@outlook.com**，标题注明「公司 + 岗位名称 + 姓名」，欢迎附开源贡献、技术博客或性能优化案例。
+> **投递方式**：简历发送至 **Sherry.sy1225@outlook.com**，标题注明「岗位编号 + 岗位名称 + 姓名」，欢迎附开源贡献、技术博客或性能优化案例。
 
 ## 岗位一览
 
-### 一、超进化智能 HyperVolve（急招 · base 上海）
+### 一、客户 A（急招 · base 上海）
 
 | # | 岗位 | 方向关键词 |
 | --- | --- | --- |
 | 01 | 后训练研究员 / 工程师（自进化方向） | RSI / 自进化 / AI4S / 后训练 / 研究型 Agent |
 
-### 二、Naive AI 北京智衍慧生（急招 · base 北京 / 深圳 / 上海）
+### 二、客户 B（急招 · base 北京 / 深圳 / 上海）
 
 | # | 岗位 | 方向关键词 |
 | --- | --- | --- |
@@ -29,7 +29,7 @@
 
 另有非技术急招岗位 3 个（见文末「非技术急招岗位」）：销售负责人（模型 API）、专家标注团队运营、AI Native 产品设计师（UI / UX）。
 
-### 三、墨紫方昇（⛔ 已停止招聘）
+### 三、客户 C（⛔ 已停止招聘）
 
 以下 6 个岗位已关闭，仅作历史存档，不再接受投递。
 
@@ -44,9 +44,9 @@
 
 ---
 
-## 一、超进化智能 HyperVolve
+## 一、客户 A
 
-超进化（上海）智能科技有限公司，聚焦 RSI（Recursive Self-Improvement，递归自我改进）与 AI for Science，走 Model + Harness + Evaluator 三者协同进化的技术路线，开源面向 RSI 的公开评测基准 RSI-Compass。
+该客户聚焦 RSI（Recursive Self-Improvement，递归自我改进）与 AI for Science 方向，走 Model + Harness + Evaluator 三者协同进化的技术路线。
 
 ### 后训练研究员 / 工程师（自进化方向）｜急招 · base 上海
 
@@ -73,11 +73,10 @@
 
 ---
 
-## 二、Naive AI 北京智衍慧生
+## 二、客户 B
 
-Naive AI 是一家新一代 AGI 模型公司，使命是「智能的下一次跃迁，由智能自己完成」，坚持 AI4AI——让 AI 参与模型的研究与构建，打造能持续自我进化的智能体系。公司成立于 2026 年 2 月，以开放权重模型为起点，通过架构改造、中期训练、后训练与强化学习提升模型能力，并探索递归自我改进（RSI）闭环。已开源 309B MoE 模型 Naive-N0.5-Flash，自研推理系统 NaiveRT。
+该客户是一家新一代 AGI 模型公司，坚持 AI4AI——让 AI 参与模型的研究与构建，打造能持续自我进化的智能体系。以开放权重模型为起点，通过架构改造、中期训练、后训练与强化学习提升模型能力，并探索递归自我改进（RSI）闭环。
 
-> 官方招聘站：https://naive-ai.jobs.feishu.cn/index/position/list
 
 ### 01 大模型合成数据 Infra 工程师（急招，北京 / 深圳 / 上海）
 
@@ -399,11 +398,11 @@ Naive AI 是一家新一代 AGI 模型公司，使命是「智能的下一次跃
 
 ---
 
-### 非技术急招岗位（Naive AI）
+### 非技术急招岗位（客户 B）
 
-以下岗位在官方招聘站同步招聘，岗位描述以官网实时页面为准：
+以下为非技术类急招岗位，详情请邮件咨询：
 
-- **NaiveAI 销售负责人（模型 API）** — 急招，北京 / 深圳 / 上海
+- **客户 B 销售负责人（模型 API）** — 急招，北京 / 深圳 / 上海
 - **专家标注团队运营（高校人才与众包运营）** — 急招，北京 / 深圳 / 上海
 - **AI Native 产品设计师（UI / UX）** — 急招，北京
 
@@ -411,25 +410,15 @@ Naive AI 是一家新一代 AGI 模型公司，使命是「智能的下一次跃
 
 ## 投递方式
 
-简历发送至 **Sherry.sy1225@outlook.com**，标题注明「公司 + 岗位名称 + 姓名」。
+简历发送至 **Sherry.sy1225@outlook.com**，标题注明「岗位编号 + 岗位名称 + 姓名」。
 
 欢迎附开源贡献、技术博客或性能优化案例。
 
-> 岗位信息以各公司官方实时页面为准；Naive AI 岗位亦可通过官方招聘站投递：https://naive-ai.jobs.feishu.cn/index/position/list
+> 所有岗位均通过本页邮箱投递，请勿通过其他渠道。
 
 ---
 
-## 资料来源
-
-- Naive AI 技术岗位与公司信息（北京、深圳、上海）：https://www.workbuddy.cn/space/d/fqSltzG5HIxUsHPNofHgTc
-- Naive AI 岗位拆解与人才 Mapping（2026-12-17）：https://www.workbuddy.cn/space/d/dK0QbLpi8fptgwSgJiwu22
-- 超进化智能公司介绍模板（候选人版）：https://www.workbuddy.cn/space/d/8rzlkdpLGcxmP1cbOZwyt8
-- 超进化智能公司分析与后训练研究员岗位弹药包：https://www.workbuddy.cn/space/d/CLUghRNk6zGKAyncpkf2Za
-- 客户岗位 Mapping（墨紫 / 超进化，2026-12-14）：https://www.workbuddy.cn/space/d/GHOMKE5szwAlcEYhWKAMLH
-
----
-
-# 历史存档：墨紫方昇（⛔ 已停止招聘，不再接受投递）
+# 历史存档：客户 C（⛔ 已停止招聘，不再接受投递）
 
 > 以下 JD 仅作历史留存，对应岗位已全部关闭。
 
