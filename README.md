@@ -4,6 +4,8 @@
 >
 > **投递方式**：简历发送至 **Sherry.sy1225@outlook.com**，标题注明「岗位编号 + 岗位名称 + 姓名」，欢迎附开源贡献、技术博客或性能优化案例。
 
+📄 **技术报告**｜[Self-Improving Research Agents for AI4S: A Systems Agenda for AI Infrastructure](https://github.com/tuyaxiaowan-svg/ai4s-infra-agenda) —— 12 页，拆解 AI4S / 自进化研究 Agent 的 7 个 infra 瓶颈（沙箱执行、轨迹供给、Verifier 与信用分配、长程训练、知识注入、具身仿真、工具协议网关），每个瓶颈都对应下方的一个在招方向；报告第 7 节末尾与仓库首页均指向本页。
+
 ## 给候选人的几点说明
 
 **关于流程节奏**
